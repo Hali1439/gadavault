@@ -18,7 +18,7 @@ interface BlogPost {
 
 const posts: BlogPost[] = [
   {
-    title: "The Silent Strength of Arsi Women: Redefining Rights & Resilience",
+    title: "The Silent Strength of Women! Siinqee: Redefining Rights & Resilience",
     excerpt:
       "Among the Arsi Oromo of Ethiopia, women’s voices rise not only in ritual but in resistance — weaving identity, justice, and design into every thread of their lives.",
     img: "/arsi-woman.jpg", // Replace with your asset
